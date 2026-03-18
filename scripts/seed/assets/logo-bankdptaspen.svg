@@ -1,0 +1,8 @@
+<svg width="512" height="160" viewBox="0 0 512 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="160" rx="24" fill="#F4F0E7"/>
+  <rect x="24" y="24" width="112" height="112" rx="24" fill="#0F2747"/>
+  <path d="M54 100V60H78C93.464 60 104 67.552 104 80C104 92.448 93.464 100 78 100H54Z" fill="#D2A343"/>
+  <path d="M129 53H160.5L181.5 86L202.5 53H234V107H207.5V90.5L190.5 117H172.5L155.5 90.5V107H129V53Z" fill="#0F2747"/>
+  <text x="248" y="74" fill="#0F2747" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700">Bank DP Taspen</text>
+  <text x="248" y="108" fill="#3A5A7A" font-family="Arial, sans-serif" font-size="16" letter-spacing="2">CORPORATE PROFILE PLATFORM</text>
+</svg>

@@ -1,0 +1,17 @@
+node_modules
+.turbo
+.next
+dist
+build
+coverage
+playwright-report
+test-results
+.DS_Store
+*.log
+.env
+.env.local
+.env.*.local
+apps/cms/media
+apps/cms/public/media
+uploads
+scripts/migrate/output

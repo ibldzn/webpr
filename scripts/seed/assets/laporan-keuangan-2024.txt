@@ -1,0 +1,4 @@
+Dokumen contoh Laporan Keuangan 2024
+
+File ini digunakan sebagai placeholder seed untuk koleksi upload `download-files`.
+Pada migrasi final, dokumen harus diganti dengan file resmi dari website publik dan direviu oleh tim internal.

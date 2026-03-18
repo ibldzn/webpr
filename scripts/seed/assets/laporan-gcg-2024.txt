@@ -1,0 +1,4 @@
+Dokumen contoh Laporan GCG 2024
+
+Placeholder ini menunjukkan pola unggah dokumen publik ke Payload CMS.
+Ganti dengan file resmi hasil migrasi sebelum go-live.
